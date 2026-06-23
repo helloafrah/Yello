@@ -1,0 +1,27 @@
+Yello? My first App. A step by step guide of whatever the fuck I did.
+
+
+15-04-26;
+I started, ideating with ChatGpt. (15:24)
+Created a project on Firebase Console named yello-app-0000. Idek what that is T_T
+Apparently it helped me create a login thingy for my app? I enabled email & google login methods.
+npx create-react-app yello, i was told to use this in terminal & then some packages were installed, okay definitely not "some"
+Is React a thing? like some java type shit?
+After a lifetime, whatever was installing, was finally installed.
+Okay React is an app?
+The terminal suddenly opened a new tab & it apparently shows---"Edit src/App.js and save to reload." React is running :) But WTF EVEN IS IT
+Magically, theres a folder named yello in my laptop now, with all the files generated? What?
+Now im installing firebase in the yello folder, dont ask me why please, im crashing out
+ITS WORKING ITS WORKING, SIGN UP HO GAYA, I CAN SEE THE USER GENERATED ON FIREBASE
+Now we're creating a database to store user data.
+Okay so firebase is actually a pre made backend setup for any app that anyone wants to develop. Got it.
+React is a toolkit for frontend.
+GPT Says I've built my engine.
+Made the most raw version. (17:00)
+It's working, it's working! (18:23)
+Login, User Requests & Requests Accepting happening & data getting stored in database without bugs.
+What's Next?
+Improving Requests UX.
+Integrated buttons for Requests. (18:54)
+This is so frustrating bhai!!!
+Okay UX updates working, thoda bohot. Bugsssssssss TTT___TTTTT
